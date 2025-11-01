@@ -1,0 +1,5 @@
+{
+  "name": "AClog: Attack Chain Visualizer",
+  "description": "A web application that visualizes the construction of cyber attack chains based on log correlation, inspired by the AClog research paper. It uses Gemini to simulate attack scenarios and demonstrates the process of log analysis, chain construction, and threat prediction.",
+  "requestFramePermissions": []
+}
